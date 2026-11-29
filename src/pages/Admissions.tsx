@@ -121,14 +121,9 @@ export function Admissions() {
                 </p>
               </div>
               <div className="ml-auto">
-                <a
-                  href="https://racinesgbugesera.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 bg-brand-main text-white px-5 py-2.5 rounded-lg font-medium hover:bg-brand-dark transition-colors"
-                >
+                <Link to="/parent-portal" className="inline-flex items-center gap-2 bg-brand-main text-white px-5 py-2.5 rounded-lg font-medium hover:bg-brand-dark transition-colors">
                   {t("portalLink")} <ArrowRight size={18} strokeWidth={2} />
-                </a>
+                </Link>
                 <p className="mt-2 text-xs text-brand-dark/60 text-center">
                   {t("portalUrlText")}
                 </p>
