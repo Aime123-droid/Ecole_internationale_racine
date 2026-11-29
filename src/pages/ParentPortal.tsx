@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowLeft, ArrowRight, BookOpenCheck, CalendarCheck, ExternalLink, GraduationCap, LockKeyhole, ReceiptText } from "lucide-react";
+import { ArrowLeft, ArrowRight, BookOpenCheck, CalendarCheck, GraduationCap, LockKeyhole, ReceiptText } from "lucide-react";
 import { Navbar, ContactBar } from "@/components/Navbar";
 
 const portalUrl = "https://racinesgbugesera.com";
