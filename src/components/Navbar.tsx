@@ -11,7 +11,7 @@ const navItems = [
   { key: "navHome", to: "/" },
   { key: "navAbout", to: "/about" },
   { key: "navAcademics", to: "/academics" },
-  { key: "navAdmissions", to: "/admissions" },
+  { key: "navAdmissions", to: "/admissions" },\n  { key: "schoolGearNav", to: "/school-gear" },
   { key: "navFacilities", to: "/facilities" },
   { key: "navNews", to: "/news" },
   { key: "navContact", to: "/contact" },
