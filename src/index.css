@@ -190,3 +190,94 @@ button:focus-visible {
     transition-duration: 0.01ms !important;
   }
 }
+
+
+/* Admissions, parent portal and school shop experiences */
+.racine-page-hero {
+  background: linear-gradient(135deg, #0b2545 0%, #0e4d92 65%, #1b659f 100%);
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+.racine-page-hero::after {
+  content: "";
+  position: absolute;
+  width: 360px;
+  height: 360px;
+  right: -100px;
+  top: -150px;
+  border: 1px solid rgba(255,255,255,.16);
+  border-radius: 50%;
+  box-shadow: 0 0 0 35px rgba(255,255,255,.04), 0 0 0 75px rgba(255,255,255,.03);
+  pointer-events: none;
+}
+.racine-panel {
+  background: #fff;
+  border: 1px solid var(--racine-line);
+  border-radius: 1.15rem;
+  box-shadow: var(--racine-shadow);
+}
+.racine-field {
+  width: 100%;
+  border: 1px solid #d7e0ea;
+  border-radius: .65rem;
+  background: #fff;
+  color: var(--racine-navy);
+  padding: .8rem .95rem;
+  min-height: 48px;
+  outline: none;
+  transition: border-color .2s, box-shadow .2s;
+}
+.racine-field:focus {
+  border-color: var(--racine-blue);
+  box-shadow: 0 0 0 3px rgba(14,77,146,.12);
+}
+.racine-field::placeholder { color: #8a98a8; }
+.racine-primary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .55rem;
+  border: 0;
+  border-radius: .7rem;
+  padding: .9rem 1.35rem;
+  background: var(--racine-gold);
+  color: var(--racine-navy);
+  font-weight: 750;
+  box-shadow: 0 8px 18px rgba(245,166,35,.2);
+  transition: transform .2s, box-shadow .2s, background .2s;
+}
+.racine-primary-btn:hover { transform: translateY(-2px); background: #ffc04d; box-shadow: 0 12px 24px rgba(245,166,35,.28); }
+.racine-outline-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  border: 1px solid rgba(255,255,255,.55);
+  border-radius: .7rem;
+  padding: .85rem 1.2rem;
+  color: #fff;
+  font-weight: 650;
+}
+.racine-outline-btn:hover { background: rgba(255,255,255,.12); }
+.racine-feature-card {
+  border: 1px solid var(--racine-line);
+  border-radius: 1rem;
+  padding: 1.35rem;
+  background: #fff;
+  transition: transform .2s, box-shadow .2s, border-color .2s;
+}
+.racine-feature-card:hover { transform: translateY(-4px); box-shadow: var(--racine-shadow-hover); border-color: #c5d6e8; }
+.racine-step-number {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background: var(--racine-blue-soft);
+  color: var(--racine-blue);
+  font-weight: 800;
+}
+@media (max-width: 640px) {
+  .racine-primary-btn, .racine-outline-btn { width: 100%; }
+}
