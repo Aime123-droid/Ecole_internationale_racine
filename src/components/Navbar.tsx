@@ -75,7 +75,7 @@ export function Navbar() {
                 </Button>
                 <Button variant="outline" size="sm" asChild>
                   <a
-                    href="https://racinesgbugesera.com"
+                    href="#/parent-portal"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-sm font-medium flex items-center gap-1 px-3 py-2"
@@ -101,7 +101,7 @@ export function Navbar() {
               </Button>
               <Button variant="outline" size="sm" className="md:hidden" asChild>
                 <a
-                  href="https://racinesgbugesera.com"
+                  href="#/parent-portal"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="px-3 py-2 text-xs font-medium flex items-center gap-1.5"
@@ -140,7 +140,7 @@ export function Navbar() {
                   <Globe size={16} strokeWidth={2} />
                 </button>
                 <a
-                  href="https://racinesgbugesera.com"
+                  href="#/parent-portal"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-2 block w-full text-left text-sm font-medium py-2 text-brand-main"
