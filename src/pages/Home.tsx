@@ -56,13 +56,9 @@ export function Home() {
               </Link>
             </Button>
             <Button variant="outline" size="lg" className="w-full sm:w-auto border-white text-white hover:bg-white hover:text-brand-dark" asChild>
-              <a
-                href="https://racinesgbugesera.com"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+              <Link to="/parent-portal">
                 {t("parentPortal")} <ExternalLink size={16} strokeWidth={2} />
-              </a>
+              </Link>
             </Button>
           </div>
         </div>
