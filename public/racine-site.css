@@ -1,0 +1,81 @@
+/* Independent GitHub Pages stylesheet: loaded directly from the project base URL. */
+:root {
+  color-scheme: light;
+  --racine-navy: #0b2545;
+  --racine-blue: #0e4d92;
+  --racine-gold: #f5a623;
+  --racine-pale: #e8f1fa;
+}
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  min-width: 320px;
+  color: var(--racine-navy);
+  background: #f5f8fc;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+nav {
+  background: rgba(255,255,255,.97);
+  box-shadow: 0 4px 18px rgba(11,37,69,.08);
+}
+nav a, nav button { text-decoration: none; }
+h1,h2,h3 { line-height: 1.15; }
+button, a { transition: .2s ease; }
+button { cursor: pointer; }
+img { max-width: 100%; }
+section { position: relative; }
+section h1 { letter-spacing: -.035em; }
+section a, button {
+  border-radius: .55rem;
+}
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+  outline: 3px solid rgba(245,166,35,.8);
+  outline-offset: 3px;
+}
+input, textarea, select {
+  max-width: 100%;
+  box-sizing: border-box;
+  font: inherit;
+}
+.racine-page-hero {
+  color: #fff;
+  background: linear-gradient(135deg,#0b2545,#0e4d92 65%,#1b659f);
+  overflow: hidden;
+}
+.racine-panel,.racine-feature-card {
+  background: #fff;
+  border: 1px solid #e5eaf0;
+  border-radius: 1rem;
+  box-shadow: 0 12px 32px rgba(11,37,69,.08);
+}
+.racine-feature-card { padding: 1.35rem; }
+.racine-feature-card:hover { transform: translateY(-3px); box-shadow: 0 18px 42px rgba(11,37,69,.14); }
+.racine-field {
+  width: 100%;
+  padding: .8rem .95rem;
+  min-height: 48px;
+  border: 1px solid #d7e0ea;
+  border-radius: .65rem;
+  background: #fff;
+  color: var(--racine-navy);
+}
+.racine-field:focus { border-color: var(--racine-blue); box-shadow: 0 0 0 3px rgba(14,77,146,.12); }
+.racine-primary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .55rem;
+  padding: .9rem 1.35rem;
+  border: 0;
+  border-radius: .7rem;
+  background: var(--racine-gold);
+  color: var(--racine-navy);
+  font-weight: 750;
+}
+.racine-primary-btn:hover { background: #ffc04d; transform: translateY(-2px); }
+@media (max-width: 640px) {
+  body { overflow-x: hidden; }
+  .racine-primary-btn { width: 100%; }
+}
