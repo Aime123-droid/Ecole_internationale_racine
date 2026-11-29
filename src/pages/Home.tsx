@@ -51,7 +51,7 @@ export function Home() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <Button size="lg" className="w-full sm:w-auto" asChild>
-              <Link to="/admissions">
+              <Link to="/apply">
                 {t("btnApply")} <ArrowRight size={18} strokeWidth={2} />
               </Link>
             </Button>
