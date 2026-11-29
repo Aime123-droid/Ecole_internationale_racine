@@ -319,16 +319,13 @@ function FeatureCard({ icon, titleKey, descKey }: FeatureCardProps) {
 
 interface PortalLinkProps {
   label: string;
-  url: string;
   desc: string;
 }
 
-function PortalLink({ label, url, desc }: PortalLinkProps) {
+function PortalLink({ label, desc }: PortalLinkProps) {
   return (
-    <a
-      href={`https://${url}`}
-      target="_blank"
-      rel="noopener noreferrer"
+    <Link
+      to="/parent-portal"
       className="flex items-center justify-between p-4 rounded-xl border border-brand-main/20 bg-brand-light/50 hover:bg-brand-light/80 transition-colors group"
     >
       <div>
@@ -336,10 +333,9 @@ function PortalLink({ label, url, desc }: PortalLinkProps) {
         <div className="text-xs text-brand-dark/60 mt-1">{desc}</div>
       </div>
       <div className="text-xs font-bold text-brand-main group-hover:text-brand-dark">
-        {url}
-        <ExternalLink size={14} strokeWidth={2} className="ml-1 inline" />
+        Open portal <ExternalLink size={14} strokeWidth={2} className="ml-1 inline" />
       </div>
-    </a>
+    </Link>
   );
 }
 
