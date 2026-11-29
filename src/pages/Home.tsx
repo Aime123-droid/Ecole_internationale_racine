@@ -176,7 +176,6 @@ export function Home() {
               <div className="space-y-3">
                 <PortalLink
                   label={t("parentPortal")}
-                  url={t("portalUrlText")}
                   desc={t("portalDesc")}
                 />
                 <Button size="lg" className="w-full" asChild>
