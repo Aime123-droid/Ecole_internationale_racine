@@ -184,7 +184,7 @@ export function Home() {
                   desc={t("portalDesc")}
                 />
                 <Button size="lg" className="w-full" asChild>
-                  <Link to="/admissions">{t("btnApply")} <ArrowRight size={18} strokeWidth={2} /></Link>
+                  <Link to="/apply">{t("btnApply")} <ArrowRight size={18} strokeWidth={2} /></Link>
                 </Button>
               </div>
             </div>
