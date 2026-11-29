@@ -2,6 +2,7 @@ import { useTranslation } from "react-i18next";
 import { SectionTitle, Breadcrumb } from "@/components/SectionTitle";
 import { Navbar, ContactBar } from "@/components/Navbar";
 import { WhatsAppInline } from "@/components/WhatsAppButton";
+import { Link } from "react-router-dom";
 import {
   FileText,
   Calendar,
