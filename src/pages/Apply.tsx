@@ -1,4 +1,5 @@
-import { FormEvent, useState } from "react";
+import { useState } from "react";
+import type { FormEvent } from "react";
 import { Link } from "react-router-dom";
 import { ArrowLeft, ArrowRight, CheckCircle2, FileText, GraduationCap, Mail, Phone } from "lucide-react";
 import { Navbar, ContactBar } from "@/components/Navbar";
